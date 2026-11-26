@@ -270,24 +270,47 @@ export default function Shop() {
         }}
       />
 
-      {/* Lyra banner — wide skinny obsidian screen on the RIGHT wall, above
-          dappa/kollmann. 4:1 aspect to match the banner image. */}
+      {/* Fastlane banner — RIGHT wall, above dappa/kollmann, front half of
+          the old Lyra banner's span (+Z is the viewer's left on this wall).
+          ~2.56:1 to match the banner image. */}
       <Billboard
         src="/models/obsidianscreen.glb"
-        position={[1.08, 1.46, 0]}
+        position={[1.08, 1.46, 0.325]}
         rotation={[0, Math.PI / 2, 0]}
-        targetWidth={1.8}
+        targetWidth={1.15}
+        targetHeight={0.49}
+        depthScale={0.3}
+        meshEmissiveIntensity={1.0}
+        hoverScale={1.05}
+        onClick={() => openProject('fastlane')}
+        screen={{
+          image: '/pictures/fastlanebanner.webp',
+          width: 1.075,
+          height: 0.42,
+          offset: [0, 0, 0.07],
+          emissiveIntensity: 1.2,
+        }}
+      />
+
+      {/* Lyra square gradient logo — RIGHT wall, to the viewer's right of
+          the Fastlane banner, same height. */}
+      <Billboard
+        src="/models/obsidianscreen.glb"
+        position={[1.08, 1.46, -0.68]}
+        rotation={[0, Math.PI / 2, 0]}
+        targetWidth={0.49}
         targetHeight={0.49}
         depthScale={0.3}
         meshEmissiveIntensity={1.0}
         hoverScale={1.05}
         onClick={() => openProject('lyra')}
         screen={{
-          image: '/pictures/lyrabanner.webp',
-          width: 1.692,
+          image: '/pictures/lyrasquarelogo.webp',
+          width: 0.42,
           height: 0.42,
           offset: [0, 0, 0.07],
           emissiveIntensity: 1.2,
+          fit: 'cover',
         }}
       />
 
@@ -318,7 +341,7 @@ export default function Shop() {
           so it's only visible when you orbit around the building. */}
       <Billboard
         src="/models/obsidianscreen.glb"
-        position={[0.08, 1.5, -1.08]}
+        position={[0.73, 1.5, -1.08]}
         rotation={[0, Math.PI, 0]}
         targetWidth={0.55}
         targetHeight={0.55}
@@ -341,7 +364,7 @@ export default function Shop() {
           which is +X in world coords). */}
       <Billboard
         src="/models/obsidianscreen.glb"
-        position={[0.73, 1.5, -1.08]}
+        position={[0.08, 0.6, -1.08]}
         rotation={[0, Math.PI, 0]}
         targetWidth={0.55}
         targetHeight={0.55}
@@ -362,7 +385,7 @@ export default function Shop() {
       {/* Unreal Engine logo — back wall, RIGHT of AceVerse (-X from viewer's POV). */}
       <Billboard
         src="/models/obsidianscreen.glb"
-        position={[-0.57, 1.5, -1.08]}
+        position={[-0.57, 0.6, -1.08]}
         rotation={[0, Math.PI, 0]}
         targetWidth={0.55}
         targetHeight={0.55}
@@ -383,7 +406,7 @@ export default function Shop() {
       {/* Airtable logo — back wall, same square frame, sits BELOW AceVerse. */}
       <Billboard
         src="/models/obsidianscreen.glb"
-        position={[0.08, 0.6, -1.08]}
+        position={[-0.57, 1.5, -1.08]}
         rotation={[0, Math.PI, 0]}
         targetWidth={0.55}
         targetHeight={0.55}
@@ -393,6 +416,28 @@ export default function Shop() {
         onClick={() => openProject('airtableclone')}
         screen={{
           image: '/pictures/airtablelogo.webp',
+          width: 0.48,
+          height: 0.48,
+          offset: [0, 0, -0.02],
+          emissiveIntensity: 1.2,
+          fit: 'cover',
+        }}
+      />
+
+      {/* Method logo — back wall, RIGHT of Airtable (-X from viewer's POV),
+          below Unreal. */}
+      <Billboard
+        src="/models/obsidianscreen.glb"
+        position={[0.08, 1.5, -1.08]}
+        rotation={[0, Math.PI, 0]}
+        targetWidth={0.55}
+        targetHeight={0.55}
+        depthScale={0.3}
+        meshEmissiveIntensity={1.0}
+        hoverScale={1.05}
+        onClick={() => openProject('method')}
+        screen={{
+          image: '/pictures/methodlogo.webp',
           width: 0.48,
           height: 0.48,
           offset: [0, 0, -0.02],

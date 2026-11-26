@@ -2,6 +2,20 @@
 // (the William Yang tabbed surface). Each entry is uniform so the same modal
 // can render any of them.
 export const PROJECTS = {
+  fastlane: {
+    title: 'FASTLANE',
+    role: 'Software Engineer',
+    accent: '#ffffff',
+    description:
+      'AI marketing platform used by 70,000+ businesses. Went from $0 to $1M ARR in 2 months and raised $3.5M. Its AI agent plans campaigns, makes video and image ads, posts them and runs paid Meta ads for brands.',
+    bullets: [
+      'Full-stack across a React/TypeScript web app and a Convex backend with about 480 tables.',
+      'Worked on the AI agent runtime on AWS Fargate: up to 128 agent turns at once, typed tools, and spend caps enforced in code.',
+      'Built AI video and image ad generation, plus Meta Ads (13 months of performance history), TikTok, Instagram, YouTube and Stripe billing.',
+      'Made paid-ads analytics about 2× faster on large accounts; shipped through a 16-shard merge queue, about 10 minutes from push to merge.',
+    ],
+    images: ['/pictures/fastlaneteam1.webp', '/pictures/fastlaneteam2.webp'],
+  },
   lyra: {
     title: 'LYRA',
     role: 'Built for Kollmann client',
@@ -109,6 +123,24 @@ export const PROJECTS = {
       '/pictures/aceverse4.webp',
     ],
   },
+  method: {
+    title: 'METHOD',
+    role: 'Co-founder',
+    accent: '#e0263a',
+    description:
+      'A maths exam-prep app I co-founded so secondary-school students can practise without stacks of printed papers. Covers NCEA and Cambridge IGCSE / AS & A Level.',
+    bullets: [
+      'Past papers, generated question sets and mock exams in one app.',
+      'Students write their working on a tablet with a stylus, or upload handwritten work.',
+      'AI marks each step against the marking scheme, explains mistakes, and tracks topics that need more practice.',
+      'Live on the Apple App Store, with Android in testing.',
+    ],
+    images: ['/pictures/method1.webp'],
+    links: [
+      { label: 'method.study', url: 'https://www.method.study' },
+      { label: 'App Store', url: 'https://apps.apple.com/app/id6815527714' },
+    ],
+  },
   airtableclone: {
     title: 'AIRTABLE CLONE',
     role: 'Solo build',
@@ -175,8 +207,8 @@ export const PROJECTS = {
 
 // Tab data for the William Yang overview modal. Each list is just an array
 // of slugs pointing into PROJECTS above.
-export const EXPERIENCE = ['kollmann', 'lyra', 'optiver', 'cba', 'dappa', 'unsw'];
-export const SIDE_PROJECTS = ['aceverse', 'airtableclone', 'minecrafthack', 'unrealengine5'];
+export const EXPERIENCE = ['fastlane', 'kollmann', 'lyra', 'optiver', 'cba', 'dappa', 'unsw'];
+export const SIDE_PROJECTS = ['method', 'aceverse', 'airtableclone', 'minecrafthack', 'unrealengine5'];
 
 export const CONTACT = {
   email: 'williamyangg05@gmail.com',
